@@ -111,7 +111,7 @@ export default function App() {
             </div>
             <div className="crest"><Flower2 size={30} strokeWidth={1} /></div>
             <p className="eyebrow">Together with our families</p>
-            <h1>{wedding.bride}<em>&</em>{wedding.groom}</h1>
+            <h1>{wedding.groom}<em>&</em>{wedding.bride}</h1>
             <Ornament />
             <p className="invite-copy">Request the pleasure of your company<br />as we celebrate a beautiful beginning.</p>
             <a className="scroll-cue" href="#invitation">SCROLL TO EXPLORE <span>↓</span></a>
