@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Music2, VolumeX, CalendarDays, Clock3, Sparkles, Flower2, ChevronDown, MapPin } from 'lucide-react';
+import GoldDust from './components/GoldDust';
 
 const wedding = {
   bride: 'Shrutika Dashrathne',
@@ -94,6 +95,7 @@ export default function App() {
   return (
     <main>
       <div className={`invitation-site${phase === 'opened' ? ' is-visible' : ''}`} aria-hidden={phase !== 'opened'}>
+        <GoldDust />
         <audio ref={audioRef} src="/music/The Wedding Song.mp3" loop preload="none" />
         <button className="music-toggle" onClick={toggleMusic} aria-label={musicOn ? 'Turn music off' : 'Turn music on'}>
           {musicOn ? <VolumeX size={17} /> : <Music2 size={17} />}
