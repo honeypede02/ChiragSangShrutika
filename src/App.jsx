@@ -1,12 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { Music2, VolumeX, CalendarDays, Clock3, Sparkles, Flower2, ChevronDown, MapPin } from 'lucide-react';
 import GoldDust from './components/GoldDust';
+import WeddingDateScratchCard from './components/WeddingDateScratchCard';
 
 const wedding = {
   bride: 'Shrutika Dashrathne',
   groom: 'Chirag Pede',
-  date: 'Friday, 29 January 2027',
-  address: 'Pune, Maharashtra, India',
   venues: [
     {
       type: 'Wedding',
@@ -115,7 +114,6 @@ export default function App() {
             <h1>{wedding.bride}<em>&</em>{wedding.groom}</h1>
             <Ornament />
             <p className="invite-copy">Request the pleasure of your company<br />as we celebrate a beautiful beginning.</p>
-            <div className="hero-date"><span>{wedding.date}</span><b>✦</b><span>{wedding.address}</span></div>
             <a className="scroll-cue" href="#invitation">SCROLL TO EXPLORE <span>↓</span></a>
           </div>
           <div className="arch arch-one" /><div className="arch arch-two" />
@@ -143,6 +141,7 @@ export default function App() {
               </div>
             </div>
           </div>
+          <WeddingDateScratchCard />
           <div className="signature"><span>With love</span><strong>{wedding.groom} & {wedding.bride}</strong></div>
           <Ornament />
         </section>

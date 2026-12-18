@@ -26,6 +26,15 @@ const particles = particleLayers.flatMap((layer, layerIndex) =>
   particleSeeds.map((particle, index) => {
     const xJitter = layerIndex === 0 ? 0 : (index * 7 + layerIndex * 3) % 11 - 5;
     const yJitter = layerIndex === 0 ? 0 : (index * 5 + layerIndex * 4) % 13 - 6;
+    const particleNumber = layerIndex * particleSeeds.length + index;
+    const sparkle = particleNumber % 5 === 0 || particleNumber % 5 === 3;
+    const sparkleIntensity = sparkle
+      ? particleNumber % 25 === 0
+        ? 'long'
+        : particleNumber % 15 === 3
+          ? 'bright'
+          : 'regular'
+      : null;
 
     return {
       ...particle,
@@ -40,9 +49,9 @@ const particles = particleLayers.flatMap((layer, layerIndex) =>
       opacity: particle.opacity + layer.opacity,
       peakOpacity: particle.peakOpacity + layer.opacity,
       dimOpacity: particle.dimOpacity + layer.opacity,
-      sparkle: (layerIndex * particleSeeds.length + index) % 6 === 3,
-      sparkleDuration: `${3 + (index + layerIndex * 3) % 5}s`,
-      sparkleDelay: `${-((index * 3 + layerIndex * 5) % 13)}s`
+      sparkleIntensity,
+      sparkleDuration: `${2 + ((particleNumber * 7) % 31) / 10}s`,
+      sparkleDelay: `${(-((particleNumber * 17) % 41) / 3).toFixed(2)}s`
     };
   })
 );
@@ -52,7 +61,11 @@ export default function GoldDust() {
     <div className="gold-dust" aria-hidden="true">
       {particles.map((particle, index) => (
         <span
-          className={`gold-dust-particle${particle.sparkle ? ' gold-dust-particle--sparkle' : ''}`}
+          className={[
+            'gold-dust-particle',
+            particle.sparkleIntensity && 'gold-dust-particle--sparkle',
+            particle.sparkleIntensity && `gold-dust-particle--sparkle-${particle.sparkleIntensity}`
+          ].filter(Boolean).join(' ')}
           key={index}
           style={{
             '--particle-x': particle.x,
