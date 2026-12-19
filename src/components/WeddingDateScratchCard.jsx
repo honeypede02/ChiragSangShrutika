@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 
 const weddingTimestamp = Date.parse('2027-01-29T00:00:00+05:30');
-const scratchThreshold = 15;
+const scratchThreshold = 10;
 const sampleWidth = 48;
 const sampleHeight = 32;
 
