@@ -135,9 +135,9 @@ export default function App() {
             <div className="family-detail">
               <span>BRIDE'S PARENTS</span>
               <div className="family-names">
-                <strong>Mrs. Sushma Mahavir Dashrathne</strong>
+                <strong>Mrs. Sushma Mahavir Dasharathna</strong>
                 <strong>&</strong>
-                <strong>Mr. Mahavir Shantappa Dashrathne</strong>
+                <strong>Mr. Mahavir Shantappa Dasharathna</strong>
               </div>
             </div>
           </div>
@@ -211,7 +211,7 @@ export default function App() {
         <footer className="footer">
           <Ornament />
           <p className="footer-message">Awaiting your Presence</p>
-          <h2>Pede And Dashrathne Family</h2>
+          <h2>Pede And Dasharathna Family</h2>
         </footer>
       </div>
       {phase !== 'opened' && (
