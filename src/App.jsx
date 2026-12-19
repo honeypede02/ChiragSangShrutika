@@ -4,8 +4,8 @@ import GoldDust from './components/GoldDust';
 import WeddingDateScratchCard from './components/WeddingDateScratchCard';
 
 const wedding = {
-  bride: 'Shrutika Dashrathne',
-  groom: 'Chirag Pede',
+  bride: 'Shrutika',
+  groom: 'Chirag',
   venues: [
     {
       type: 'Wedding',
@@ -127,17 +127,17 @@ export default function App() {
             <div className="family-detail">
               <span>GROOM'S PARENTS</span>
               <div className="family-names">
-                <strong>Mrs. Sakshi Pede</strong>
+                <strong>Mrs. Sakshi Vikas Pede</strong>
                 <strong>&</strong>
-                <strong>Mr. Vikas Pede</strong>
+                <strong>Mr. Vikas Manohar Pede</strong>
               </div>
             </div>
             <div className="family-detail">
               <span>BRIDE'S PARENTS</span>
               <div className="family-names">
-                <strong>Mrs. Sushma Dashrathne</strong>
+                <strong>Mrs. Sushma Mahavir Dashrathne</strong>
                 <strong>&</strong>
-                <strong>Mr. Mahavir Dashrathne</strong>
+                <strong>Mr. Mahavir Shantappa Dashrathne</strong>
               </div>
             </div>
           </div>
