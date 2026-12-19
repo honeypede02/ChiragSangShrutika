@@ -23,7 +23,7 @@ const wedding = {
     }
   ],
   events: [
-    { name: 'Shrimantini, Engagement & Sangeet', date: '28 January 2027', time: '6:30 PM onwards', note: 'An evening of music, blessings and celebration.', image: '/images/engagement-sangeet.png', imageAlt: 'Illustration of the couple celebrating their engagement in formal attire' },
+    { name: 'Shrimantini, Engagement & Sangeet', date: '28 January 2027', time: '3 PM onwards', note: 'An evening of music, blessings and celebration.', image: '/images/engagement-sangeet.png', imageAlt: 'Illustration of the couple celebrating their engagement in formal attire' },
     { name: 'Haldi', date: '28 January 2027', time: '10:00 PM onwards', note: 'A night to remember with laughter and turmeric.', image: '/images/haldi.png', imageAlt: 'Illustration of the couple in yellow Haldi outfits' },
     { name: 'Wedding Ceremony', date: '29 January 2027', time: '12:15 PM', note: 'As we begin our forever, surrounded by love.', image: '/images/wedding-ceremony.png', imageAlt: 'Illustration of the couple in traditional wedding attire' },
     { name: 'Reception', date: '31 January 2027', time: '7:00 PM onwards', note: 'Dinner, greeting and memories to cherish.', image: '/images/reception.png', imageAlt: 'Illustration of the couple in reception attire' }
@@ -135,9 +135,9 @@ export default function App() {
             <div className="family-detail">
               <span>BRIDE'S PARENTS</span>
               <div className="family-names">
-                <strong>Mrs. Sushma Mahavir Dasharathna</strong>
+                <strong>Mrs. Sushma Mahaveer Dasharathna</strong>
                 <strong>&</strong>
-                <strong>Mr. Mahavir Shantappa Dasharathna</strong>
+                <strong>Mr. Mahaveer Shantappa Dasharathna</strong>
               </div>
             </div>
           </div>
